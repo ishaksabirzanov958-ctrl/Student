@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: Student
+    datasource:
+      url: jdbc:mysql://127.0.0.1:3306/Student_list_db
+      username: root
+      possword: root1234
+      driver-class-name: com.mysql.cj.jdbc.Driver
+    jpa:
+      hibernate:
+        ddl-auto: update
+      show-sql: true
+
